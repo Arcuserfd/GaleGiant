@@ -1,0 +1,70 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "Giant's Deep",
+	"starSystem": "SolarSystem",
+	"removeChildren": [
+		"Sector_GD/Clouds_GD"
+	],
+	"Atmosphere": {
+		"size": 740,
+		"fogSize": 740,
+		"useAtmosphereShader": true,
+		"hasOxygen": true,
+		"hasTrees": true,
+		"atmosphereTint": {
+			"r": 84,
+			"g": 161,
+			"b": 153,
+			"a": 255
+		},
+		"fogTint": {
+			"r": 84,
+			"g": 161,
+			"b": 153,
+			"a": 255
+					},
+		"clouds": {
+			"texturePath": "planets/assets/galegiant.png",
+			"capPath": "planets/assets/galegiantcap.png",
+			"rampPath": "planets/assets/galegiantramp.png",
+			"outerCloudRadius": 950,
+			"innerCloudRadius": 800
+		}
+	},
+	"Rings": [
+		{
+			"innerRadius": 1760,
+			"inclination": 5,
+			"outerRadius": 3260,
+			"texture": "planets/assets/galegiantr.png",
+			"opacityCurve": [
+				{
+					"time": 1,
+					"value": 1
+				},
+				{
+					"time": 8,
+					"value": 1
+				},
+				{
+					"time": 21,
+					"value": 0
+				}
+			],
+			"scaleCurve": [
+				{
+					"time": 1,
+					"value": 1
+				},
+				{
+					"time": 8,
+					"value": 1
+				},
+				{
+					"time": 21,
+					"value": 0.6
+				}
+			]
+		}
+	]
+}
